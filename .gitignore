@@ -1,0 +1,20 @@
+# Environment variables
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# ChromaDB
+data/chroma_db/
+data/index_storage/
+data/transcripts/
+
+# Next.js
+frontend/.next/
+frontend/node_modules/
+
+# OS files
+.DS_Store
